@@ -34,7 +34,7 @@ var status = cake
     .GetCakeStauts();
 ```
 
-###POM - Solution 
+### POM - Solution 
 The best option is to review the test and check if the test is not to complicated.
 The alternative solution is to create the facade.
 
